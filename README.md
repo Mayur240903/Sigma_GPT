@@ -1,4 +1,4 @@
-# SigmaGPT
+# NexusAI – Conversational AI Platform
 
 A modern, full-stack ChatGPT replica built from scratch using the MERN stack and OpenAI's API. This application provides a seamless chat interface with conversation history management, similar to ChatGPT.
 
